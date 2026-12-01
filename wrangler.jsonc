@@ -22,7 +22,7 @@
   },
   // Set this to the exact origin clients use before deploying.
   "vars": {
-    "PUBLIC_BASE_URL": "https://whatsapp-mcp.example.workers.dev",
+    "PUBLIC_BASE_URL": "https://whatsapp-mcp.fldr.workers.dev",
     "DEVICE_NAME": "whatsapp-mcp",
     "RECEIVE_INTERVAL_MINUTES": "60",
     "SESSION_MODE": "on_demand",
@@ -39,7 +39,8 @@
   // OAuth tokens only. Message archive and WhatsApp keys live in the Durable Object.
   "kv_namespaces": [
     {
-      "binding": "OAUTH_KV"
+      "binding": "OAUTH_KV",
+      "id": "baff3ab3a48646658d1e443b8359ed51"
     }
   ],
   "durable_objects": {
